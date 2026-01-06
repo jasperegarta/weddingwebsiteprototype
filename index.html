@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylesheet/index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cookie&family=Rouge+Script&display=swap" rel="stylesheet">
+
+
+    <script src="https://kit.fontawesome.com/1a47ad8434.js" crossorigin="anonymous"></script>
+    <title>#Jas&TineTiedTheKnot</title>
+</head>
+
+<body>
+    <div class="lsize-nav">
+
+        <li><a href="#hometitle">Home</a></li>
+        <li><a href="https://docs.google.com/forms/d/192xzqNTB-b5dqZkiwqngSy6YPKQJ3kmUooG41Qf8ShU/edit"
+                target="_blank">Rsvp</a></li>
+        <li><a href="#prewedvideo">Pre Wedding Video</a></li>
+        <li><a href="#ourstory">Our Story</a></li>
+        <li><a href="#eventChurch">Event and Church</a></li>
+        <li><a href="#entourage">Entourage</a></li>
+        <li><a href="#attire">Attire</a></li>
+        <li><a href="#gift">Gift</a></li>
+        <li><a href="#contushead">Contact Us</a></li>
+
+    </div>
+    <div id="myNav" class="overlay">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+        <div class="overlay-content">
+            <a href="#hometitle" onclick="closeNav()">Home</a>
+            <a href="https://docs.google.com/forms/d/192xzqNTB-b5dqZkiwqngSy6YPKQJ3kmUooG41Qf8ShU/edit" target="_blank"
+                onclick="closeNav()">Rsvp</a>
+            <a href="#prewedvideo" onclick="closeNav()">Pre Wedding Video</a>
+            <a href="#ourstory" onclick="closeNav()">Our Story</a>
+            <a href="#eventChurch" onclick="closeNav()">Event and Church</a>
+            <a href="#entourage" onclick="closeNav()">Entourage</a>
+            <a href="#attire" onclick="closeNav()">Attire</a>
+            <a href="#gift" onclick="closeNav()">Gift</a>
+            <a href="#contushead" onclick="closeNav()">Contact Us</a>
+        </div>
+    </div>
+    <div onclick="openNav()" class="menu">
+        <b>Home</b>
+        <p>&#9776</p>
+    </div>
+
+    <div class="mainContainer">
+        <div class="head" id="hometitle">
+            <div id="home">
+                <p class="fade fade-up">Kristine</p>
+                <p class="fade fade-up">and</p>
+                <p class="fade fade-up">Jasper</p>
+                <span class="fade fade-up" id="invText">
+                    <p>Come and join as we celebrate our wedding on March 28, 2026</p>
+                </span>
+                <span class="fade fade-up">
+                    <button id="btnRsvp">
+                        <a href="https://docs.google.com/forms/d/192xzqNTB-b5dqZkiwqngSy6YPKQJ3kmUooG41Qf8ShU/edit"
+                            target="_blank">Click here
+                            for RSVP</a>
+
+                    </button>
+
+
+                </span>
+            </div>
+
+            <div class="wedtimer">
+                <div class="img1 fade fade-left">
+                    <img src="jasper and tine.jpg" alt="jastine">
+                </div>
+                <div class="countTimer fade fade-right" >
+                    <span>
+                        <p class="textTitle">See you in</p>
+                        <span>
+                            <div class="countdown">
+
+                                <div class="frame">
+                                    <div class="top" unit="days">
+                                        <div class="wrapper" unit="days">
+                                            <div id="days-top"></div>
+                                        </div>
+                                    </div>
+                                    <div class="bottom" unit="days">
+                                        <div id="days-bottom"></div>
+                                    </div>
+                                    <!--     <div class="dot"></div>
+                        <div class="dot right"></div>-->
+                                </div>
+                                <div class="frame">
+                                    <div class="top" unit="hours">
+                                        <div class="wrapper" unit="hours">
+                                            <div id="hours-top"></div>
+                                        </div>
+                                    </div>
+                                    <div class="bottom" unit="hours">
+                                        <div id="hours-bottom"></div>
+                                    </div>
+                                    <!--       <div class="dot"></div>
+                        <div class="dot right"></div>-->
+                                </div>
+                                <div class="frame">
+                                    <div class="top" unit="minutes">
+                                        <div class="wrapper" unit="minutes">
+                                            <div id="minutes-top"></div>
+                                        </div>
+                                    </div>
+                                    <div class="bottom" unit="minutes">
+                                        <div id="minutes-bottom"></div>
+                                    </div>
+                                    <!-- <div class="dot"></div>
+                        <div class="dot right"></div>-->
+                                </div>
+                                <div class="frame">
+                                    <div class="top" unit="seconds">
+                                        <div class="wrapper" unit="seconds">
+                                            <div id="seconds-top"></div>
+                                        </div>
+                                    </div>
+                                    <div class="bottom" unit="seconds">
+                                        <div id="seconds-bottom"></div>
+                                    </div>
+                                    <!--  <div class="dot"></div>
+                        <div class="dot right"></div> -->
+                                </div>
+                                <div class="unit-label">Days</div>
+                                <div class="unit-label">Hrs</div>
+                                <div class="unit-label">Mins</div>
+                                <div class="unit-label"id="prewedvideo" >Secs</div>
+                            </div>
+                </div>
+            </div>
+            <div class="wedvideo  fade fade-up" >
+
+                <span class="animate">
+                    <p class="textTitle" > Pre Wedding Video </p>
+                </span>
+
+                <video controls autoplay>
+                    <source src="jastinevideo.mp4" type="video/mp4">
+                </video>
+
+            </div>
+
+        </div>
+        <div class="OurStory" id="ourstory">
+
+            <div class="journey">
+                <p id="storyTitle">Our Story</p>
+                <div class="timeline">
+                    <div class="timeline__event  animated fadeInUp delay-3s timeline__event--type1 fade fade-left">
+                        <div class="timeline__event__icon ">
+                            How we met
+
+                        </div>
+                        <div class="timeline__event__date">
+                            <img src="baguio2.jpg" alt="">
+                        </div>
+                        <div class="timeline__event__content ">
+                            <div class="timeline__event__title">
+                                June 2019
+                            </div>
+                            <div class="timeline__event__description">
+                                <p>
+                                    It all started at work in June 2019 when two paths crossed in the most
+                                    unexpected
+                                    way. I was working as a Timekeeper, and Jasper was working as an IT in the same
+                                    company.
+                                    We were teased by our colleagues, and then we were finally introduced.
+                                    Although neither of us was looking for love at the time, we couldn't help but
+                                    notice the instant connection. Our first conversation was effortless,
+                                    filled with laughter, shared interests, and a spark that we both knew we
+                                    couldn’t
+                                    ignore.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline__event animated fadeInUp delay-2s timeline__event--type2 fade fade-right">
+                        <div class="timeline__event__icon">
+                            The First Date
+
+                        </div>
+                        <div class="timeline__event__date">
+                            <img src="jt3.jpg" alt="">
+                        </div>
+                        <div class="timeline__event__content">
+                            <div class="timeline__event__title">
+                                JULY 2019
+                            </div>
+                            <div class="timeline__event__description">
+                                <p>
+                                    After a few weeks of getting to know each other and talking on the phone,
+                                    we decided to go on our first official date. We went to Greenfield in
+                                    Mandaluyong
+                                    and decided to have a few drinks while listening to the beautiful songs that
+                                    were
+                                    being played. We were so happy, laughing at each other, and sharing stories
+                                    about
+                                    our past. It was an evening we’ll never forget, and we both left feeling like
+                                    we'd
+                                    known each other forever.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline__event animated fadeInUp delay-1s timeline__event--type3 fade fade-left">
+                        <div class="timeline__event__icon">
+                            Six-years Journey
+
+                        </div>
+                        <div class="timeline__event__date">
+                            <img src="jasper and tine.jpg" alt="">
+                        </div>
+                        <div class="timeline__event__content">
+                            <div class="timeline__event__title">
+                                December 2023
+                            </div>
+                            <div class="timeline__event__description">
+                                <p>
+                                    Our six-year journey has been a roller coaster.
+                                    In December 2023, we faced our first serious challenge - we lost our first baby.
+                                    We
+                                    were so excited and eager to become parents. It broke our hearts and devastated
+                                    us,
+                                    but through it all, we chose to stay together. In that painful moment,
+                                    we realized just how deeply we love each other, and we held on to our faith that
+                                    God
+                                    would bless us in His perfect time.
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="timeline__event animated fadeInUp timeline__event--type1 fade fade-right">
+                        <div class="timeline__event__icon">
+                            2nd challenge
+
+                        </div>
+                        <div class="timeline__event__date">
+                            <img src="bora2.jpg" alt="">
+                        </div>
+                        <div class="timeline__event__content">
+                            <div class="timeline__event__title">
+                                August 2024
+                            </div>
+                            <div class="timeline__event__description">
+                                <p>In August 2024, God tested us again - we lost our second baby. This time, we felt
+                                    our
+                                    faith
+                                    shaking, but
+                                    still, we chose
+                                    to believe that everything happens for a reason. We trust that God has better
+                                    plans
+                                    for
+                                    us
+                                    and that
+                                    something beautiful
+                                    is already being prepared.
+
+
+                                    Our journey toward forever hasn’t been easy, but it’s been filled with love,
+                                    growth,
+                                    and
+                                    countless
+                                    cherished memories.
+                                    As we take the next step toward our wedding day, we are overjoyed to celebrate
+                                    this
+                                    new
+                                    chapter with
+                                    you.
+
+
+                                    Thank you for being part of our love story. We can’t wait to share our special
+                                    day
+                                    with
+                                    the
+                                    people we
+                                    cherish most.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="wedevent fade fade-up" id="eventChurch">
+
+                <div class="imgev">
+                    <p id="storyTitle">Church</p>
+                    <img src="bulanchurch.jpg"></img>
+
+
+                    <p id="textevent">Parish of the Immaculate Conception Church</p>
+
+                    <button id="map" class="animate">
+
+                        <a href="https://www.google.com/maps/dir/12.693362,+123.903235/Saint+John+Paul+II+Parish+Church+-+Fabrica,+Bulan,+Sorsogon+(Diocese+of+Sorsogon),+Immaculate+Concepcion+Subdivision,+Bulan,+Sorsogon/@12.678123,123.8735831,6173m/data=!3m2!1e3!4b1!4m12!4m11!1m3!2m2!1d123.903235!2d12.693362!1m5!1m1!1s0x33a0d7eb29a4748d:0x5a562bfc3d703589!2m2!1d123.8846499!2d12.6628279!3e9?entry=ttu&g_ep=EgoyMDI1MDQwOC4wIKXMDSoASAFQAw%3D%3D"
+                            target="_blank">Location</a>
+
+                    </button>
+
+                </div>
+
+                <div class="imgev">
+                    <p id="storyTitle">Event Place</p>
+
+                    <img src="ald2.jpg"></img>
+
+
+                    <p id="textevent">ALD Function Hall Villa Las Palmas Subdivision</p>
+
+                    <button id="map" class="animate">
+
+                        <a href="https://www.google.com/maps/dir/12.693362,+123.903235/ALD+FUNCTION+HALL,+Bulan,+Sorsogon/@12.6791781,123.8705013,6173m/data=!3m2!1e3!4b1!4m12!4m11!1m3!2m2!1d123.903235!2d12.693362!1m5!1m1!1s0x33a0d7701a7d4d17:0x758a9f0b507541b9!2m2!1d123.8816658!2d12.6699414!3e9?entry=ttu&g_ep=EgoyMDI1MDQwOC4wIKXMDSoASAFQAw%3D%3D"
+                            target="_blank">Location</a>
+
+                    </button>
+                </div>
+
+            </div>
+            <div class="section">
+                <div class="carousel">
+                    <ul class="gallery">
+                        <li class="card" style="--timer: 1"><img src="bora1.jpg" alt=""></li>
+                        <li class="card" style="--timer: 2"><img src="bora2.jpg" alt=""></li>
+                        <li class="card" style="--timer: 3"><img src="jt1.jpg" alt=""></li>
+                        <li class="card" style="--timer: 4"><img src="jt4.jpg" alt=""></li>
+                        <li class="card" style="--timer: 5"><img src="jt3.jpg" alt=""></li>
+                        <li class="card" style="--timer: 6"><img src="jt6.jpg" alt=""></li>
+                        <li class="card" style="--timer: 7"><img src="jt7.jpg" alt=""></li>
+                        <li class="card" style="--timer: 8"><img src="jt2.jpg" alt=""></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="entourage" id="entourage">
+            <span id="wedento1" class="fade fade-left"><img src="weddingento1.png" alt=""></span>
+            <span id="wedento2" class="fade fade-right"><img src="weddingento2.png" alt=""></span>
+        </div>
+        <div id="attire" class="colorpallet fade fade-up">
+            <p id="storyTitle" class="animate">Attaire Color Options</p>
+            <b class="animate" id="strictcolor">We kindly encourage our guest to dress in our color pallet on our
+                special day</b>
+            <b class="animate" id="strictcolor">For Ninangs (Dress/Gown)</b>
+            <p id="sagegreen" class="animate">Sage Green</p>
+            <p id="armygreen" class="animate">Army Green</p>
+
+            <b class="animate" id="strictcolor">For Ninongs (Barong)</b>
+            <p id="beige" class="animate">Beige</p>
+
+            <b class="animate" id="strictcolor">For Guest (Semi Formal)</b>
+            <p id="sagegreen" class="animate">Women</p>
+            <p id="beige" class="animate">Man</p>
+
+        </div>
+        <div class="gift fade fade-up">
+            <p id="gift" class="animate">Gift Idea</p>
+            <p class="animate">
+                "Our life together has already begun. We have almost everything under the sun.
+                If you should wish to buy as a gift, A little extra money would give us a lift.
+            </p>
+            <p class="animate">
+
+                But most importantly, we request that you share our day as our wedding guest.
+                Now that we've saved you any fuss, we can't wait for you to celebrate with us."
+
+            </p>
+
+        </div>
+        <div class="footer fade fade-up">
+            <p id="contushead" class="animate">Contact Us</p>
+            <div class="contactus">
+
+                <a href="https://www.facebook.com/kristine.vidad.12/" target="_blank"
+                    class="fa-brands fa-square-facebook" style='font-size:50px'></a>
+
+                <a href="https://www.instagram.com/johnjasper25/" target="_blank" class="fa-brands fa-square-instagram"
+                    style='font-size:50px'></a>
+
+            </div>
+            <div class="hastag fade fade-up">
+                <p class="animate">#Jas&TineTiedTheKnot</p>
+                <p class="animate">Thank you for being part of our Wedding</p>
+                <i class="fa-solid fa-heart"></i>
+                <i class="fa-solid fa-heart"></i>
+                <i class="fa-solid fa-heart"></i>
+            </div>
+            <br>
+
+
+
+
+        </div>
+
+
+    </div>
+    <script src="index.js"></script>
+</body>
+
+</html>
